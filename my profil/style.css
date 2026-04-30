@@ -1,0 +1,269 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Arial', sans-serif;
+}
+
+/* 🌌 Background */
+body {
+  background-color: #f3e8ff;
+  color: #2c2c2c;
+}
+
+/* 🧭 NAVBAR */
+header {
+  background: linear-gradient(to right, #8e2de2, #c084fc);
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: white;
+}
+
+header h1 {
+  font-size: 24px;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+nav a {
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+}
+
+nav a:hover {
+  color: #ffe4ff;
+}
+
+/* 🌟 HERO */
+#hero {
+  padding: 60px 20px;
+}
+
+.hero-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+}
+
+/* 👤 PROFILE IMAGE */
+.profile-img {
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 5px solid #c084fc;
+}
+
+/* ✨ BUTTONS */
+.btn-cv, .socials a {
+  display: inline-block;
+  padding: 10px 18px;
+  margin-top: 10px;
+  background: linear-gradient(to right, #8e2de2, #c084fc);
+  color: white;
+  border-radius: 25px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.btn-cv:hover, .socials a:hover {
+  transform: scale(1.05);
+  opacity: 0.9;
+}
+
+/* 🧠 ABOUT CARD */
+.about-card {
+  background: white;
+  padding: 25px;
+  margin: 40px;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(142, 45, 226, 0.2);
+}
+
+.about-tags span {
+  display: inline-block;
+  background: #e0bbff;
+  padding: 5px 10px;
+  margin: 5px;
+  border-radius: 10px;
+  font-size: 12px;
+}
+
+/* 💡 SKILLS CARDS */
+.skills-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+  padding: 30px;
+}
+
+.skill {
+  background: white;
+  padding: 20px;
+  border-radius: 15px;
+  text-align: center;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+  transition: 0.3s;
+}
+
+.skill:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 25px rgba(142, 45, 226, 0.3);
+}
+
+/* 📩 CONTACT */
+#contact {
+  text-align: center;
+  padding: 40px;
+}
+
+/* 🦶 FOOTER */
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #8e2de2;
+  color: white;
+  margin-top: 30px;
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Arial', sans-serif;
+}
+
+/* 🌌 Background */
+body {
+  background-color: #f3e8ff;
+  color: #2c2c2c;
+}
+
+/* 🧭 NAVBAR */
+header {
+  background: linear-gradient(to right, #8e2de2, #c084fc);
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: white;
+}
+
+header h1 {
+  font-size: 24px;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+nav a {
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+}
+
+nav a:hover {
+  color: #ffe4ff;
+}
+
+/* 🌟 HERO */
+#hero {
+  padding: 60px 20px;
+}
+
+.hero-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+}
+
+/* 👤 PROFILE IMAGE */
+.profile-img {
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 5px solid #c084fc;
+}
+
+/* ✨ BUTTONS */
+.btn-cv, .socials a {
+  display: inline-block;
+  padding: 10px 18px;
+  margin-top: 10px;
+  background: linear-gradient(to right, #8e2de2, #c084fc);
+  color: white;
+  border-radius: 25px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.btn-cv:hover, .socials a:hover {
+  transform: scale(1.05);
+  opacity: 0.9;
+}
+
+/* 🧠 ABOUT CARD */
+.about-card {
+  background: white;
+  padding: 25px;
+  margin: 40px;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(142, 45, 226, 0.2);
+}
+
+.about-tags span {
+  display: inline-block;
+  background: #e0bbff;
+  padding: 5px 10px;
+  margin: 5px;
+  border-radius: 10px;
+  font-size: 12px;
+}
+
+/* 💡 SKILLS CARDS */
+.skills-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+  padding: 30px;
+}
+
+.skill {
+  background: white;
+  padding: 20px;
+  border-radius: 15px;
+  text-align: center;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+  transition: 0.3s;
+}
+
+.skill:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 25px rgba(142, 45, 226, 0.3);
+}
+
+/* 📩 CONTACT */
+#contact {
+  text-align: center;
+  padding: 40px;
+}
+
+/* 🦶 FOOTER */
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #8e2de2;
+  color: white;
+  margin-top: 30px;
+}
